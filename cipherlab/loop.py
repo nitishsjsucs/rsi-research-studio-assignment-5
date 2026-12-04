@@ -132,17 +132,28 @@ class Trace(list):
         return out
 
 
+def _results_dir() -> str:
+    """--quick runs (CIPHERLAB_QUICK=1) write to results/quick/, so a demo never overwrites the full runs."""
+    return os.path.join(RESULTS, "quick") if os.environ.get("CIPHERLAB_QUICK") else RESULTS
+
+
 def save_json(name: str, payload) -> str:
-    os.makedirs(RESULTS, exist_ok=True)
-    path = os.path.join(RESULTS, name)
+    out = _results_dir()
+    os.makedirs(out, exist_ok=True)
+    path = os.path.join(out, name)
     with open(path, "w") as f:
         json.dump(payload, f, indent=2, default=_default)
     return path
 
 
 def load_json(name: str):
-    with open(os.path.join(RESULTS, name)) as f:
-        return json.load(f)
+    """Read a result, preferring this mode's own copy (quick runs fall back to the full runs)."""
+    for d in dict.fromkeys([_results_dir(), RESULTS]):
+        path = os.path.join(d, name)
+        if os.path.exists(path):
+            with open(path) as f:
+                return json.load(f)
+    raise FileNotFoundError(name)
 
 
 def _default(o):

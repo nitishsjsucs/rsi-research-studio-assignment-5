@@ -33,6 +33,10 @@ def args(default_seeds: int = 3, **extra):
     a = p.parse_args()
     if a.quick:
         a.seeds = 1
+        # demo runs keep their results and charts apart from the committed full runs
+        global FIGURES
+        os.environ["CIPHERLAB_QUICK"] = "1"
+        FIGURES = os.path.join(ROOT, "docs", "figures", "quick")
     return a
 
 
