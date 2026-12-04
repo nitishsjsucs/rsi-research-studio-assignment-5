@@ -1,8 +1,9 @@
-# Recording script: one video per part
+# Recording script: one video, one chapter per part
 
-Each part is a 6-12 minute screen recording: the README section, the code, a live run, the committed full-run
-output. Run labs live with `--quick` (small budgets, one seed, under a minute each), then open the committed
-`output.txt` for the full numbers. Keep a terminal and an editor side by side.
+The whole assignment is one screen recording with a YouTube chapter per part. Each chapter shows the README section,
+the code, a live run and the committed full-run output; add the video link and each chapter’s start time to the
+*Video* table in the root README. Run labs live with `--quick` (small budgets, one seed, under a minute each),
+then open the committed `output.txt` for the full numbers. Keep a terminal and an editor side by side.
 
 Before recording anything:
 

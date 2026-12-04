@@ -65,7 +65,7 @@ What this shows:
 9. [What went wrong](#what-went-wrong)
 10. [Fairness rules](#fairness-rules)
 11. [Testing](#testing)
-12. [Videos](#videos)
+12. [Video](#video)
 13. [Repository layout](#repository-layout)
 14. [Limitations](#limitations)
 15. [Credits](#credits)
@@ -442,20 +442,23 @@ The tests in [`tests/`](tests) check:
 
 ---
 
-## Videos
+## Video
 
-One recording per part, following [docs/VIDEO_SCRIPT.md](docs/VIDEO_SCRIPT.md) (what to open, run and point at).
+One recording of the whole assignment, with a YouTube chapter for each part, so every part below has its own link.
+[docs/VIDEO_SCRIPT.md](docs/VIDEO_SCRIPT.md) lists what to open, run and point at in each chapter.
 
-| Part | Topic | YouTube |
+**Video:** *link to be added*
+
+| Part | Topic | Chapter starts at |
 |---|---|---|
-| 0 | The problem, the harness, the fairness rules | *link to be added* |
-| 1 | Read a frontier claim (10.01–10.02) | *link to be added* |
-| 2 | Budget RSI (10.03–10.05) | *link to be added* |
-| 3 | SO-RSI (10.06–10.08) | *link to be added* |
-| 4 | Scaling: AReaL-RSI and SwarmRSI (10.09–10.11) | *link to be added* |
-| 5 | Adaptive workflows: RSIFlow and Self-HPO (10.12–10.14) | *link to be added* |
-| 6 | Environments and metrics (10.15–10.17) | *link to be added* |
-| 7 | Finale: three methods, one budget | *link to be added* |
+| 0 | The problem, the harness, the fairness rules | *mm:ss* |
+| 1 | Read a frontier claim (10.01–10.02) | *mm:ss* |
+| 2 | Budget RSI (10.03–10.05) | *mm:ss* |
+| 3 | SO-RSI (10.06–10.08) | *mm:ss* |
+| 4 | Scaling: AReaL-RSI and SwarmRSI (10.09–10.11) | *mm:ss* |
+| 5 | Adaptive workflows: RSIFlow and Self-HPO (10.12–10.14) | *mm:ss* |
+| 6 | Environments and metrics (10.15–10.17) | *mm:ss* |
+| 7 | Finale: three methods, one budget | *mm:ss* |
 
 ---
 
